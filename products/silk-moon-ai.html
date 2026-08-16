@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Silk Moon AI — YunLuo Silk Co</title>
+<style>
+  :root {
+    --ink: #2b2320;
+    --cream: #faf6f0;
+    --gold: #b08d4f;
+    --rose: #8f5a5a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  header {
+    text-align: center;
+    padding: 70px 20px 50px;
+    background: linear-gradient(160deg, #f3e9dc 0%, #e8d5c0 100%);
+    border-bottom: 3px solid var(--gold);
+  }
+  header h1 {
+    font-size: 2.6rem;
+    letter-spacing: 3px;
+    font-weight: normal;
+  }
+  header p.tagline {
+    margin-top: 12px;
+    font-style: italic;
+    color: var(--rose);
+    font-size: 1.1rem;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 50px 20px; }
+  .crumb {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+  }
+  .crumb a { color: var(--gold); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  .product {
+    display: grid;
+    grid-template-columns: minmax(260px, 380px) 1fr;
+    gap: 44px;
+    align-items: start;
+    margin-bottom: 60px;
+  }
+  .product img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #e5dccf;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    display: block;
+  }
+  h2 {
+    font-size: 1.6rem;
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+  }
+  .product h2 { margin-top: 0; }
+  .price {
+    color: var(--gold);
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin: 18px 0 6px;
+  }
+  .vat { font-size: 0.88rem; color: #6b5f56; margin-bottom: 22px; }
+  .lede { margin-bottom: 18px; }
+  ul.specs { list-style: none; margin: 22px 0; }
+  ul.specs li {
+    padding: 9px 0;
+    border-top: 1px solid #e5dccf;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  ul.specs li span:first-child { color: #6b5f56; }
+  .buy {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 13px 30px;
+    background: var(--ink);
+    color: var(--cream);
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border-radius: 4px;
+  }
+  .buy:hover { background: #433732; }
+  section { margin-bottom: 60px; }
+  .policies p { max-width: 700px; margin-bottom: 10px; font-size: 0.95rem; }
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--ink);
+    color: #d8cfc4;
+    font-size: 0.9rem;
+  }
+  footer a { color: #e8d5b0; }
+  @media (max-width: 720px) {
+    .product { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>YunLuo Silk Co</h1>
+  <p class="tagline">Fine mulberry silk, woven with care</p>
+</header>
+
+<main>
+  <p class="crumb"><a href="../index.html">&larr; Back to all products</a></p>
+
+  <div class="product">
+    <img src="../images/silk-moon-ai.png"
+         alt="Silk Moon AI — a productivity software subscription from YunLuo Silk Co">
+
+    <div>
+      <h2>Silk Moon AI</h2>
+
+      <!-- PLACEHOLDER COPY -----------------------------------------------
+           Replace the paragraph below with your real product description.
+           Whatever you publish here must match the `description` column in
+           the Stripe agentic-commerce product feed, and must describe only
+           this product (no store links, no competitor or accessory talk).
+           ----------------------------------------------------------------- -->
+      <p class="lede">Silk Moon AI is an AI productivity software subscription
+        from YunLuo Silk Co. It is sold and delivered digitally, with no
+        physical item shipped.</p>
+
+      <p class="price">£1.00</p>
+      <p class="vat">Excludes VAT, which is calculated at checkout.</p>
+
+      <ul class="specs">
+        <li><span>Format</span><span>Digital subscription — nothing ships</span></li>
+        <li><span>Availability</span><span>In stock</span></li>
+        <li><span>Sold by</span><span>YunLuo Silk Co</span></li>
+        <li><span>Delivery</span><span>Access details sent by email</span></li>
+      </ul>
+
+      <!-- Swap this href for your live Stripe payment link when ready. -->
+      <a class="buy" href="../index.html#contact">Enquire to buy</a>
+    </div>
+  </div>
+
+  <section class="policies">
+    <h2>Shipping &amp; Returns</h2>
+    <p><strong>Delivery:</strong> Silk Moon AI is a digital product. No item is
+      shipped; access details are sent to the email address given at checkout.</p>
+    <p><strong>Returns:</strong> Unused items may be returned within 30 days of
+      delivery for a full refund.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yunluosilk2026@gmail.com">yunluosilk2026@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 YunLuo Silk Co. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
